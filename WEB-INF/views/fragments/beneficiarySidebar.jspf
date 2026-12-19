@@ -1,0 +1,24 @@
+    <div class="wrapper">
+        <aside class="sidebar">
+            <span class="sidebar-title">Beneficiary Menu</span>
+            <a href="${pageContext.request.contextPath}/beneficiary/dashboard">Dashboard</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/family">Add Family Member</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/family/list">Family Members</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/profile">My Profile</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/aadhaar">Aadhaar Verification</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/aadhaar/status">Aadhaar Status</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/ekyc">e-KYC Verification</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/ekyc/status">e-KYC Status</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/notifications">Notifications</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/ration-card">Ration Card Eligibility / Apply</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/ration-card/status">Ration Status</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/slots">Book FPS Slot</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/slots/status">Slot Status</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/transactions">Ration History</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/complaints/new">Raise Grievance</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/complaints">Manage Grievances</a>
+            <a href="${pageContext.request.contextPath}/beneficiary/ratings">Give Feedback</a>
+            <a href="${pageContext.request.contextPath}/">Home</a>
+            <a href="${pageContext.request.contextPath}/logout">Logout</a>
+        </aside>
+        <main class="main">

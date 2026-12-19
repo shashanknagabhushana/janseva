@@ -1,0 +1,14 @@
+<body class="auth-page">
+<div class="overlay">
+    <header class="site-header">
+        <h1>JanSEVA Ration: A Secure and Scalable Web Platform for Public Distribution System</h1>
+        <p>${empty pageSubtitle ? 'Smart Public Distribution System' : pageSubtitle}</p>
+    </header>
+    <nav class="auth-nav">
+        <a href="${pageContext.request.contextPath}/">Home</a>
+        <a href="${pageContext.request.contextPath}/register">Register</a>
+        <a href="${pageContext.request.contextPath}/login">Beneficiary Login</a>
+        <a href="${pageContext.request.contextPath}/fps/login">FPS Login</a>
+        <a href="${pageContext.request.contextPath}/delivery/login">Delivery Login</a>
+        <a href="${pageContext.request.contextPath}/admin/login">Admin Login</a>
+    </nav>

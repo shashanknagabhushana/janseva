@@ -1,0 +1,17 @@
+    <div class="wrapper">
+        <aside class="sidebar">
+            <span class="sidebar-title">Administrator Menu</span>
+            <a href="${pageContext.request.contextPath}/admin/dashboard">Dashboard</a>
+            <a href="${pageContext.request.contextPath}/admin/users/beneficiaries">Pending Beneficiaries</a>
+            <a href="${pageContext.request.contextPath}/admin/users/fps">Pending FPS Dealers</a>
+            <a href="${pageContext.request.contextPath}/admin/users/delivery">Pending Delivery Agents</a>
+            <a href="${pageContext.request.contextPath}/admin/aadhaar">Aadhaar Verification</a>
+            <a href="${pageContext.request.contextPath}/admin/ekyc">e-KYC Verification</a>
+            <a href="${pageContext.request.contextPath}/admin/ration-cards">Ration Card Applications</a>
+            <a href="${pageContext.request.contextPath}/admin/ratings">Ratings Report</a>
+            <a href="${pageContext.request.contextPath}/admin/complaints">Complaints</a>
+            <a href="${pageContext.request.contextPath}/admin/transactions">Ration Transactions</a>
+            <a href="${pageContext.request.contextPath}/">Home</a>
+            <a href="${pageContext.request.contextPath}/logout">Logout</a>
+        </aside>
+        <main class="main">

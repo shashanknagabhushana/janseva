@@ -1,0 +1,8 @@
+    <footer class="site-footer">
+        <h3>JanSEVA Ration</h3>
+        <p>Developed Using Java &bull; JSP &bull; Servlets &bull; JDBC &bull; MySQL</p>
+        <p>&copy; 2026 Major Project</p>
+    </footer>
+</div>
+</body>
+</html>

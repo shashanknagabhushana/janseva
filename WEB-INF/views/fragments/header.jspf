@@ -1,0 +1,6 @@
+<body class="app-page">
+<div class="overlay">
+    <header class="site-header">
+        <h1>JanSEVA Ration: A Secure and Scalable Web Platform for Public Distribution System</h1>
+        <p>${empty pageSubtitle ? 'Smart Public Distribution System' : pageSubtitle}</p>
+    </header>

@@ -1,0 +1,10 @@
+    <div class="wrapper">
+        <aside class="sidebar">
+            <span class="sidebar-title">Delivery Menu</span>
+            <a href="${pageContext.request.contextPath}/delivery/dashboard">Dashboard</a>
+            <a href="${pageContext.request.contextPath}/delivery/assigned">Assigned Deliveries</a>
+            <a href="${pageContext.request.contextPath}/delivery/history">Delivery History</a>
+            <a href="${pageContext.request.contextPath}/">Home</a>
+            <a href="${pageContext.request.contextPath}/logout">Logout</a>
+        </aside>
+        <main class="main">
