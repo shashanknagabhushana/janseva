@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.janseva.web.WebSecurityIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.547 s - in com.janseva.web.WebSecurityIntegrationTest

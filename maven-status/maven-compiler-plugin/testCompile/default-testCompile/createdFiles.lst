@@ -1,0 +1,9 @@
+com\janseva\web\WebSecurityIntegrationTest.class
+com\janseva\service\RationServiceIntegrationTest$1.class
+com\janseva\service\UserServiceIntegrationTest.class
+com\janseva\service\EmailNotificationIntegrationTest$FakeSmtpServer.class
+com\janseva\service\EmailNotificationIntegrationTest.class
+com\janseva\service\RationServiceIntegrationTest.class
+com\janseva\service\RationServiceIntegrationTest$Fixture.class
+com\janseva\service\EmailNotificationIntegrationTest$1.class
+com\janseva\service\OtpServiceIntegrationTest.class
